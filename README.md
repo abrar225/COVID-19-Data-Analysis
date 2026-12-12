@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="COVID-19 Analysis · Explore historical trends and forecasting assumptions.">
+
+[Analysis notebook](this_is_my_project_complete_this_so_i_can_export_.ipynb)
+
 # COVID-19 data analysis and forecasting
 
 [Open the project notebook](this_is_my_project_complete_this_so_i_can_export_.ipynb)
